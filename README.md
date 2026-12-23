@@ -111,7 +111,13 @@ The Saudi Esports Federation's official digital platform, which brings the feder
 A multi-tenant security operations platform that detects and tracks security incidents such as DDoS attacks and other threats. Each tenant gets an isolated view of its own security posture. The platform turns incoming security data into events, raises alarms when threats are detected, and produces incident reports so security teams can monitor, investigate, and respond quickly.
 
 **Fillflix** · *Dec 2020 – May 2022*
-Business-to-business logistics platform serving carriers and self-employed carriers, offering fleet, load, bid, and driver management, subscriptions, navigation, and real-time tracking.
+An end-to-end B2B freight logistics platform that digitizes day-to-day operations for carrier companies and self-employed carriers. It brings the full carrier workflow into a single subscription-based product:
+- **Load marketplace & bidding:** carriers discover loads, submit competitive bids, and manage the load lifecycle from award to delivery.
+- **Fleet & driver operations:** centralized management of vehicles and drivers, including assignment of drivers to loads.
+- **Real-time visibility:** live GPS tracking and integrated navigation give dispatchers and drivers a shared, up-to-date view of every shipment.
+- **Subscription model:** tiered access to platform services for businesses of different sizes.
+
+Under the hood, the platform runs on high-traffic Java microservices that use CQRS to separate read and write workloads, with Elasticsearch powering fast search and MySQL guaranteeing transactional consistency.
 
 **Logistics & GPS Tracking**
 - **[Masarat GPS Tracking](https://play.google.com/store/apps/details?id=com.masarategy)**: real-time tracking of all driver locations.
