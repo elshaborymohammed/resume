@@ -104,13 +104,13 @@ Specializes in **event-driven microservices**, **cloud-native infrastructure**, 
 
 ## Selected Projects
 
-**[Saudi Esports Federation Platform](https://saudiesports.sa)** · *Solutions by STC*
+**[Saudi eSport Federation](https://saudiesports.sa)** · *Solutions by STC* · *Jan 2023 – Jun 2025*
 The Saudi Esports Federation's official digital platform, which brings the federation's services for clubs, teams, players, and stakeholders online. It runs on a Spring Boot microservices backend covering user and organization accounts, team and club registration and management, the SEF Awards program, and an incident and disciplinary case-management workflow (case filing, legal representatives, deliberation sessions, and a full audit trail). Shared services handle document management, scheduled jobs, reporting, and OTP verification with email and SMS notifications. Services communicate over REST and Apache Kafka, and their relational schemas are versioned with Liquibase.
 
-**Security Operations Platform** · *Jul 2022 – Present*
+**Security Operations Platform** · *Jun 2022 – Dec 2022*
 A multi-tenant security operations platform that detects and tracks security incidents such as DDoS attacks and other threats. Each tenant gets an isolated view of its own security posture. The platform turns incoming security data into events, raises alarms when threats are detected, and produces incident reports so security teams can monitor, investigate, and respond quickly.
 
-**Fillflix** · *Dec 2020 – May 2022*
+**Fillflix** · *Dec 2020 – Apr 2022*
 An end-to-end B2B freight logistics platform that digitizes day-to-day operations for carrier companies and self-employed carriers. It brings the full carrier workflow into a single subscription-based product:
 - **Load marketplace & bidding:** carriers discover loads, submit competitive bids, and manage the load lifecycle from award to delivery.
 - **Fleet & driver operations:** centralized management of vehicles and drivers, including assignment of drivers to loads.
@@ -118,21 +118,6 @@ An end-to-end B2B freight logistics platform that digitizes day-to-day operation
 - **Subscription model:** platform services offered on a subscription basis.
 
 Under the hood, the platform runs on high-traffic Java microservices that use CQRS to separate read and write workloads, with Elasticsearch powering fast search and MySQL guaranteeing transactional consistency.
-
-**Logistics & GPS Tracking**
-- **[Masarat GPS Tracking](https://play.google.com/store/apps/details?id=com.masarategy)**: real-time tracking of all driver locations.
-- **Jiibli Driver**: real-time GPS tracking used to assign drivers to package deliveries.
-- **[Jiibli Naql](https://play.google.com/store/apps/details?id=com.itsmart.jiiblinaql)** and **Jiibli Market**
-
-**Commerce & Marketplaces**
-- **[Ratbli](https://play.google.com/store/apps/details?id=com.itsmart.partyuser)**: e-commerce platform facilitating communication between clients and providers.
-- **[Ratbli Provider](https://play.google.com/store/apps/details?id=com.itsmart.partyvendor)**: real-time tracking of order requests and their status.
-- **Gulf Recruiter**: recruitment platform matching employers with candidates by skills, experience, and projects.
-- **AlGharafa Sporting Club**
-
-**Enterprise & Financial Systems**
-- **Financial System**: integrated ERP covering accounting, variable cost centers, cheque management, inventory, production, sales, purchasing, HR, and reporting.
-- **Crystal Financial**: financial system with cost centers, cheque management, and accounting reports.
 
 ---
 
