@@ -104,6 +104,9 @@ Specializes in **event-driven microservices**, **cloud-native infrastructure**, 
 
 ## Selected Projects
 
+**[Saudi Esports Federation Platform](https://saudiesports.sa)** · *Solutions by STC*
+The Saudi Esports Federation's official digital platform, which brings the federation's services for clubs, teams, players, and stakeholders online. It runs on a Spring Boot microservices backend covering user and organization accounts, team and club registration and management, the SEF Awards program, and an incident and disciplinary case-management workflow (case filing, legal representatives, deliberation sessions, and a full audit trail). Shared services handle document management, scheduled jobs, reporting, and OTP verification with email and SMS notifications. Services communicate over REST and Apache Kafka, and their relational schemas are versioned with Liquibase.
+
 **Security Operations Platform** · *Jul 2022 – Present*
 
 **Fillflix** · *Dec 2020 – May 2022*
