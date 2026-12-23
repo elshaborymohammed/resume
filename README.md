@@ -108,6 +108,7 @@ Specializes in **event-driven microservices**, **cloud-native infrastructure**, 
 The Saudi Esports Federation's official digital platform, which brings the federation's services for clubs, teams, players, and stakeholders online. It runs on a Spring Boot microservices backend covering user and organization accounts, team and club registration and management, the SEF Awards program, and an incident and disciplinary case-management workflow (case filing, legal representatives, deliberation sessions, and a full audit trail). Shared services handle document management, scheduled jobs, reporting, and OTP verification with email and SMS notifications. Services communicate over REST and Apache Kafka, and their relational schemas are versioned with Liquibase.
 
 **Security Operations Platform** · *Jul 2022 – Present*
+A multi-tenant security operations platform that detects and tracks security incidents such as DDoS attacks and other threats. Each tenant gets an isolated view of its own security posture. The platform turns incoming security data into events, raises alarms when threats are detected, and produces incident reports so security teams can monitor, investigate, and respond quickly.
 
 **Fillflix** · *Dec 2020 – May 2022*
 Business-to-business logistics platform serving carriers and self-employed carriers, offering fleet, load, bid, and driver management, subscriptions, navigation, and real-time tracking.
