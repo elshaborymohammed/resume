@@ -3,200 +3,247 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohammed Elshaboury · Technical Lead / Software Architect</title>
-<meta name="description" content="Resume of Mohammed Elshaboury, Technical Lead and Software Architect with 13+ years of experience in distributed systems, Spring Boot, Kafka and Kubernetes.">
+<title>Mohammed Elshaboury · Technical Lead &amp; Software Architect</title>
+<meta name="description" content="Mohammed Elshaboury: Technical Lead and Software Architect with 13+ years of experience in distributed systems, event-driven microservices, Spring Boot, Kafka and Kubernetes.">
+<meta property="og:title" content="Mohammed Elshaboury · Technical Lead & Software Architect">
+<meta property="og:description" content="13+ years designing and scaling distributed, high-performance systems.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #f6f7f9; --card: #ffffff; --text: #1f2328; --muted: #59636e;
-    --accent: #0969da; --line: #d1d9e0; --chip: #eef3fb;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0d1117; --card: #161b22; --text: #e6edf3; --muted: #9198a1;
-            --accent: #4493f8; --line: #30363d; --chip: #1c2633; }
+    --ink: #111827; --body: #374151; --muted: #6b7280; --rule: #e5e7eb;
+    --accent: #1e3a5f; --accent-soft: #eef2f7; --page: #ffffff; --canvas: #f3f4f6;
+    --side: #1e3a5f; --side-ink: #e8eef6; --side-muted: #a9bad0;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text);
-         font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  main { max-width: 880px; margin: 0 auto; padding: 48px 20px 64px; }
-  header { margin-bottom: 32px; }
-  h1 { font-size: 2.4rem; margin: 0; letter-spacing: -0.02em; }
-  .role { font-size: 1.2rem; color: var(--accent); font-weight: 600; margin: 4px 0 12px; }
-  .links a { color: var(--muted); margin-right: 16px; text-decoration: none; font-size: .95rem; }
-  .links a:hover { color: var(--accent); }
-  section { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
-            padding: 24px 28px; margin-bottom: 20px; }
-  h2 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted);
-       margin: 0 0 16px; }
-  .job { position: relative; padding-left: 22px; border-left: 2px solid var(--line); margin-bottom: 24px; }
-  .job:last-child { margin-bottom: 0; }
-  .job::before { content: ""; position: absolute; left: -7px; top: 8px; width: 12px; height: 12px;
-                 border-radius: 50%; background: var(--accent); }
-  .job h3 { margin: 0; font-size: 1.05rem; }
-  .job h3 span { color: var(--accent); }
-  .meta { color: var(--muted); font-size: .9rem; margin: 2px 0 8px; }
-  ul { margin: 0; padding-left: 20px; }
-  li { margin-bottom: 4px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-  .chip { background: var(--chip); color: var(--accent); border-radius: 999px; padding: 2px 12px; font-size: .85rem; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
-  .item { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
-  .item b { display: block; }
-  .item small { color: var(--muted); }
-  .item p { margin: 6px 0 0; font-size: .92rem; }
-  a { color: var(--accent); }
-  footer { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 32px; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--canvas); color: var(--body);
+         font: 15px/1.6 "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  a { color: inherit; }
+
+  .sheet { max-width: 1040px; margin: 40px auto; background: var(--page);
+           display: grid; grid-template-columns: 300px 1fr;
+           box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 12px 32px rgba(0,0,0,.06); border-radius: 6px; overflow: hidden; }
+
+  /* Sidebar */
+  aside { background: var(--side); color: var(--side-ink); padding: 44px 30px; }
+  aside h1 { font-size: 1.75rem; line-height: 1.2; margin: 0; color: #fff; font-weight: 700; letter-spacing: -.01em; }
+  aside .title { margin: 10px 0 0; color: var(--side-muted); font-weight: 500; font-size: .95rem; }
+  aside h2 { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--side-muted);
+             margin: 34px 0 12px; font-weight: 600; border-bottom: 1px solid rgba(255,255,255,.15); padding-bottom: 6px; }
+  aside ul { list-style: none; padding: 0; margin: 0; }
+  aside li { margin: 0 0 7px; font-size: .9rem; }
+  aside a { text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.25); }
+  aside a:hover { border-color: #fff; }
+  .group { margin-bottom: 14px; }
+  .group b { display: block; color: #fff; font-size: .82rem; font-weight: 600; margin-bottom: 3px; }
+  .group span { font-size: .86rem; color: var(--side-ink); }
+
+  /* Main */
+  main { padding: 44px 48px; }
+  main h2 { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+            margin: 0 0 18px; font-weight: 700; display: flex; align-items: center; gap: 12px; }
+  main h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+  main section + section { margin-top: 36px; }
+  .summary { margin: 0; color: var(--body); }
+  .summary strong { color: var(--ink); font-weight: 600; }
+
+  .role { margin-bottom: 26px; break-inside: avoid; }
+  .role:last-child { margin-bottom: 0; }
+  .role-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .role h3 { margin: 0; font-size: 1.02rem; color: var(--ink); font-weight: 600; }
+  .dates { color: var(--muted); font-size: .85rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .org { color: var(--accent); font-weight: 500; font-size: .92rem; margin: 1px 0 8px; }
+  .org span { color: var(--muted); font-weight: 400; }
+  .role ul { margin: 0; padding-left: 18px; }
+  .role li { margin-bottom: 5px; }
+  .role li::marker { color: var(--accent); }
+  .role li strong { color: var(--ink); font-weight: 600; }
+  .stack { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .stack span { background: var(--accent-soft); color: var(--accent); font-size: .76rem; font-weight: 500;
+                padding: 2px 9px; border-radius: 4px; }
+
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; }
+  .project { break-inside: avoid; }
+  .project b { color: var(--ink); font-weight: 600; font-size: .93rem; }
+  .project a { color: var(--accent); text-decoration: none; }
+  .project a:hover { text-decoration: underline; }
+  .project p { margin: 2px 0 0; font-size: .88rem; }
+  .project small { color: var(--muted); font-size: .8rem; }
+
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  td { padding: 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  td:nth-child(2) { color: var(--muted); padding-left: 12px; white-space: nowrap; }
+  td:last-child { text-align: right; color: var(--muted); white-space: nowrap; padding-left: 12px; font-variant-numeric: tabular-nums; }
+  td a { color: var(--ink); text-decoration: none; font-weight: 500; }
+  td a:hover { color: var(--accent); text-decoration: underline; }
+
+  .actions { max-width: 1040px; margin: 0 auto 48px; text-align: right; padding: 0 4px; }
+  .actions button { font: inherit; font-size: .85rem; background: var(--accent); color: #fff; border: 0;
+                    padding: 8px 16px; border-radius: 4px; cursor: pointer; }
+  .actions a { font-size: .85rem; color: var(--muted); margin-right: 16px; }
+
+  @media (max-width: 820px) {
+    .sheet { grid-template-columns: 1fr; margin: 0; border-radius: 0; }
+    main { padding: 32px 22px; }
+    aside { padding: 32px 22px; }
+    .projects { grid-template-columns: 1fr; }
+    td:nth-child(2) { display: none; }
+  }
+  @media print {
+    @page { size: A4; margin: 0; }
+    body { background: #fff; font-size: 11.5px; }
+    .sheet { margin: 0; box-shadow: none; border-radius: 0; grid-template-columns: 240px 1fr; max-width: none; }
+    aside, .stack span { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .actions { display: none; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <header>
+<div class="sheet">
+  <aside>
     <h1>Mohammed Elshaboury</h1>
-    <div class="role">Technical Lead · Software Architect</div>
-    <div class="links">
-      <a href="https://www.linkedin.com/in/elshaborymohammed">LinkedIn</a>
-      <a href="https://github.com/elshaborymohammed">GitHub</a>
-      <span style="color:var(--muted)">Egypt</span>
-    </div>
-  </header>
+    <p class="title">Technical Lead &amp; Software Architect</p>
 
-  <section>
-    <h2>About</h2>
-    <p style="margin:0"><b>Technical Lead / Software Architect</b> with 13+ years of experience designing and scaling distributed, high-performance systems. Combines deep backend engineering expertise (Spring Boot, Kafka, Kubernetes) with team leadership: leading engineering teams of up to 5, driving architectural governance, and mentoring engineers toward senior-level ownership. Specializes in event-driven microservices architecture, cloud-native infrastructure, and applying Clean Architecture and Domain-Driven Design to systematically reduce technical debt and accelerate delivery. Actively extending this foundation into applied AI/ML, with recent specialization in deep learning and generative models.</p>
-  </section>
+    <h2>Contact</h2>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/elshaborymohammed">linkedin.com/in/elshaborymohammed</a></li>
+      <li><a href="https://github.com/elshaborymohammed">github.com/elshaborymohammed</a></li>
+      <li>Egypt</li>
+    </ul>
 
-  <section>
-    <h2>Experience</h2>
+    <h2>Expertise</h2>
+    <div class="group"><b>Architecture</b><span>Distributed Systems · Microservices · Event-Driven Architecture · DDD · Clean Architecture · CQRS</span></div>
+    <div class="group"><b>Backend</b><span>Java · Spring Boot · Apache Kafka · Apache Ignite · Apache APISIX · REST</span></div>
+    <div class="group"><b>Data</b><span>PostgreSQL · MySQL · Elasticsearch · SQL &amp; NoSQL</span></div>
+    <div class="group"><b>Cloud &amp; DevOps</b><span>Kubernetes · Docker · AWS · CI/CD · Grafana Stack · Git</span></div>
+    <div class="group"><b>Quality</b><span>TDD · JUnit · Mockito · Testcontainers · SOLID · Clean Code</span></div>
+    <div class="group"><b>AI / ML</b><span>PyTorch · TensorFlow · Deep Learning · NLP · GANs</span></div>
+    <div class="group"><b>Mobile</b><span>Native Android · SQLite</span></div>
 
-    <div class="job">
-      <h3>Tech Lead Software Engineer · <span>Solutions by STC</span></h3>
-      <div class="meta">May 2022 – Dec 2025 · Cairo, Egypt</div>
-      <ul>
-        <li><b>Team Leadership:</b> As Tech Lead, owned sprint planning, code reviews, and technical mentorship, while driving architectural direction across the microservices platform.</li>
-        <li><b>Architected a microservices ecosystem</b> using Spring Boot and Apache Kafka, replacing synchronous REST communication with event-driven data streaming to markedly improve availability and enable near-real-time data flow across distributed nodes.</li>
-        <li><b>Guided the migration to a fully containerized infrastructure</b> using Kubernetes and Docker, substantially improving resource allocation efficiency and resilience under production load.</li>
-        <li><b>Engineered a low-latency data access layer</b> by integrating Apache Ignite for in-memory computing alongside APISIX as the cloud-native API gateway, significantly reducing direct database calls for high-frequency reads.</li>
-        <li><b>Process &amp; Delivery:</b> Established CI/CD practices and led design reviews, meaningfully shortening the path from commit to production and increasing release cadence.</li>
-      </ul>
-      <div class="chips"><span class="chip">Spring Boot</span><span class="chip">Kafka</span><span class="chip">Kubernetes</span><span class="chip">Docker</span><span class="chip">Apache Ignite</span><span class="chip">APISIX</span><span class="chip">CI/CD</span></div>
-    </div>
+    <h2>Education</h2>
+    <div class="group"><b>B.Sc. Mathematics &amp; Computer Science</b><span>Port Said University<br>2008 – 2012</span></div>
 
-    <div class="job">
-      <h3>Senior Software Engineer · <span>Fillflix GmbH</span></h3>
-      <div class="meta">Dec 2020 – Apr 2022 · Cairo, Egypt</div>
-      <ul>
-        <li><b>Developed a CQRS</b> design to decouple read and write operations across high-traffic microservices, substantially improving scalability under concurrent load.</li>
-        <li><b>Partnered with the Architecture team</b> to evaluate emerging technologies and define backend engineering standards adopted across the Java codebase.</li>
-        <li><b>Designed a hybrid data strategy</b> combining Elasticsearch for full-text search with MySQL for ACID-compliant transactional integrity, markedly improving retrieval speed while preserving data consistency.</li>
-        <li><b>Refactored legacy application architecture</b>, identifying bottlenecks and implementing modular improvements that increased capacity and simplified integration of new features.</li>
-        <li><b>Translated business requirements into technical specifications</b>, bridging product strategy and engineering execution.</li>
-      </ul>
-      <div class="chips"><span class="chip">Java</span><span class="chip">CQRS</span><span class="chip">Microservices</span><span class="chip">Elasticsearch</span><span class="chip">MySQL</span></div>
-    </div>
+    <h2>Languages</h2>
+    <ul>
+      <li>Arabic · Native</li>
+      <li>English · Professional (C1)</li>
+    </ul>
+  </aside>
 
-    <div class="job">
-      <h3>Senior Software Engineer · <span>Over Coffee Solutions</span></h3>
-      <div class="meta">Sep 2019 – Jun 2020 · 6th of October, Egypt</div>
-      <ul>
-        <li>Contributed to the design and development of Android-based applications, extending prior mobile engineering experience into a new product context.</li>
-        <li>Collaborated cross-functionally with product and backend teams to scope requirements and deliver features aligned with business priorities.</li>
-        <li>Applied structured testing and debugging practices to maintain stability across releases.</li>
-      </ul>
-    </div>
+  <main>
+    <section>
+      <h2>Profile</h2>
+      <p class="summary">Technical Lead and Software Architect with <strong>13+ years of experience</strong> designing, building, and scaling distributed, high-performance systems. Combines deep backend expertise in <strong>Spring Boot, Apache Kafka, and Kubernetes</strong> with hands-on technical leadership: setting architectural direction, governing engineering standards, and mentoring engineers toward senior-level ownership. Specializes in <strong>event-driven microservices</strong>, cloud-native infrastructure, and the disciplined application of Clean Architecture and Domain-Driven Design. Currently extending into <strong>applied AI/ML</strong>, with recent specialization in deep learning and generative models.</p>
+    </section>
 
-    <div class="job">
-      <h3>Senior Software Engineer · <span>ITSmart</span></h3>
-      <div class="meta">Jan 2017 – Aug 2019 · Giza, Egypt</div>
-      <ul>
-        <li><b>Designed and developed native Android applications</b> end-to-end, from database schema (SQLite) through backend integration to UI, for consumer-facing products.</li>
-        <li><b>Built multi-threaded integrations with backend REST services</b>, including wrapper classes and data-staging layers for reliable client-server communication.</li>
-        <li><b>Translated business requirements</b> into functional and technical specifications.</li>
-        <li><b>Analyzed performance and capacity constraints</b>, improving efficiency and availability.</li>
-        <li><b>Delivered a background tracking service</b> integrated into production logistics applications.</li>
-      </ul>
-      <div class="chips"><span class="chip">Android</span><span class="chip">SQLite</span><span class="chip">REST</span><span class="chip">GPS Tracking</span></div>
-    </div>
+    <section>
+      <h2>Experience</h2>
 
-    <div class="job">
-      <h3>Senior Software Engineer · <span>Alawael</span></h3>
-      <div class="meta">Jun 2015 – Dec 2016 · Egypt</div>
-      <ul>
-        <li><b>Owned the full software development lifecycle</b> (requirements, development, testing, deployment, post-release enhancement) for internal business applications.</li>
-        <li>Translated business requirements into technical specifications and delivered the solutions.</li>
-        <li>Investigated and improved application performance across existing systems.</li>
-      </ul>
-    </div>
+      <div class="role">
+        <div class="role-head"><h3>Tech Lead Software Engineer</h3><span class="dates">May 2022 – Dec 2025</span></div>
+        <div class="org">Solutions by STC <span>· Cairo, Egypt</span></div>
+        <ul>
+          <li><strong>Technical leadership:</strong> As Tech Lead, owned sprint planning, code reviews, and technical mentorship while setting architectural direction across the microservices platform.</li>
+          <li><strong>Event-driven architecture:</strong> Architected a microservices ecosystem on Spring Boot and Apache Kafka, replacing synchronous REST with event-driven streaming to markedly improve availability and enable near-real-time data flow.</li>
+          <li><strong>Cloud-native migration:</strong> Guided the move to a fully containerized platform on Kubernetes and Docker, substantially improving resource utilization and resilience under production load.</li>
+          <li><strong>Low-latency data access:</strong> Engineered an in-memory data layer with Apache Ignite behind Apache APISIX as the API gateway, significantly reducing database load for high-frequency reads.</li>
+          <li><strong>Engineering excellence:</strong> Established CI/CD practices and led design reviews, shortening the path from commit to production and increasing release cadence.</li>
+        </ul>
+        <div class="stack"><span>Spring Boot</span><span>Kafka</span><span>Kubernetes</span><span>Docker</span><span>Apache Ignite</span><span>APISIX</span><span>CI/CD</span></div>
+      </div>
 
-    <div class="job">
-      <h3>Software Engineer · <span>Alawael</span></h3>
-      <div class="meta">Jun 2014 – May 2015 · Egypt</div>
-      <ul>
-        <li><b>Conducted structured QA testing</b>: UI validation, edge-case input testing, and debugging prior to release.</li>
-        <li><b>Built claims-documentation features</b> supporting core business workflows.</li>
-      </ul>
-    </div>
+      <div class="role">
+        <div class="role-head"><h3>Senior Software Engineer</h3><span class="dates">Dec 2020 – Apr 2022</span></div>
+        <div class="org">Fillflix GmbH <span>· Cairo, Egypt</span></div>
+        <ul>
+          <li><strong>Scalability:</strong> Implemented the CQRS pattern to decouple read and write workloads across high-traffic microservices, substantially improving scalability under concurrent load.</li>
+          <li><strong>Engineering standards:</strong> Partnered with the Architecture team to evaluate emerging technologies and define backend standards adopted across the Java codebase.</li>
+          <li><strong>Data strategy:</strong> Designed a hybrid persistence model pairing Elasticsearch for full-text search with MySQL for ACID transactions, markedly improving retrieval speed while preserving consistency.</li>
+          <li><strong>Modernization:</strong> Refactored legacy architecture, resolving performance bottlenecks and introducing modular improvements that increased capacity and simplified feature integration.</li>
+        </ul>
+        <div class="stack"><span>Java</span><span>Spring Boot</span><span>CQRS</span><span>Elasticsearch</span><span>MySQL</span></div>
+      </div>
 
-    <div class="job">
-      <h3>Software Engineer · <span>Overload</span></h3>
-      <div class="meta">May 2012 – May 2014 · Egypt</div>
-      <ul>
-        <li><b>Developed web-based commerce applications</b> using Java, JSP, Servlets, SQL, HTML, and CSS.</li>
-        <li><b>Diagnosed and resolved production issues</b> in .NET applications and led handover sessions on configuration, source code, and deployment.</li>
-      </ul>
-    </div>
-  </section>
+      <div class="role">
+        <div class="role-head"><h3>Senior Software Engineer</h3><span class="dates">Sep 2019 – Jun 2020</span></div>
+        <div class="org">Over Coffee Solutions <span>· 6th of October, Egypt</span></div>
+        <ul>
+          <li>Contributed to the design and development of Android applications in a new product domain.</li>
+          <li>Partnered with product and backend teams to scope requirements and deliver features aligned with business priorities.</li>
+          <li>Applied structured testing and debugging practices to maintain stability across releases.</li>
+        </ul>
+      </div>
 
-  <section>
-    <h2>Skills</h2>
-    <div class="chips">
-      <span class="chip">Software Architecture</span><span class="chip">Distributed Systems</span><span class="chip">Microservices</span>
-      <span class="chip">Event-Driven Architecture</span><span class="chip">Clean Architecture</span><span class="chip">Domain-Driven Design</span>
-      <span class="chip">Kubernetes</span><span class="chip">Docker</span><span class="chip">AWS</span><span class="chip">Java</span><span class="chip">Spring Boot</span>
-      <span class="chip">Kafka</span><span class="chip">PostgreSQL</span><span class="chip">SQL</span><span class="chip">NoSQL</span><span class="chip">Grafana Stack</span>
-      <span class="chip">TDD</span><span class="chip">JUnit</span><span class="chip">Mockito</span><span class="chip">Testcontainers</span>
-      <span class="chip">SOLID</span><span class="chip">Clean Code</span><span class="chip">OOP</span><span class="chip">Agile</span><span class="chip">Git</span>
-      <span class="chip">Regular Expressions</span><span class="chip">Artificial Intelligence</span>
-    </div>
-  </section>
+      <div class="role">
+        <div class="role-head"><h3>Senior Software Engineer</h3><span class="dates">Jan 2017 – Aug 2019</span></div>
+        <div class="org">ITSmart <span>· Giza, Egypt</span></div>
+        <ul>
+          <li>Designed and delivered native Android applications end to end, from SQLite schema through backend integration to UI.</li>
+          <li>Built multi-threaded integrations with backend REST services, including wrapper classes and data-staging layers.</li>
+          <li>Delivered a background location-tracking service integrated into production logistics applications.</li>
+          <li>Analyzed performance and capacity constraints, improving efficiency and availability.</li>
+        </ul>
+        <div class="stack"><span>Android</span><span>SQLite</span><span>REST</span><span>GPS Tracking</span></div>
+      </div>
 
-  <section>
-    <h2>Projects</h2>
-    <div class="grid">
-      <div class="item"><b>Security Operations Platform</b><small>Jul 2022 – Present</small></div>
-      <div class="item"><b>Fillflix</b><small>Dec 2020 – May 2022</small><p>B2B platform for carriers and self-employed carriers: fleet, loads, bids and driver management, subscriptions, navigation and real-time tracking.</p></div>
-      <div class="item"><b>Gulf Recruiter</b><p>Recruitment app matching employers with candidates by skills, experience and projects.</p></div>
-      <div class="item"><b>Jiibli Driver</b><p>Real-time GPS tracking of drivers to assign package deliveries.</p></div>
-      <div class="item"><b><a href="https://play.google.com/store/apps/details?id=com.itsmart.partyvendor">Ratbli Provider</a></b><p>Real-time tracking of order requests and their status.</p></div>
-      <div class="item"><b><a href="https://play.google.com/store/apps/details?id=com.masarategy">Masarat GPS Tracking</a></b><p>Real-time GPS tracking of all drivers' locations.</p></div>
-      <div class="item"><b><a href="https://play.google.com/store/apps/details?id=com.itsmart.jiiblinaql">Jiibli Naql</a></b></div>
-      <div class="item"><b>Jiibli Market</b></div>
-      <div class="item"><b><a href="https://play.google.com/store/apps/details?id=com.itsmart.partyuser">Ratbli</a></b><p>E-commerce system connecting clients and providers.</p></div>
-      <div class="item"><b>AlGharafa Sporting Club</b></div>
-      <div class="item"><b>Financial System</b><p>Accounting, cost centers, cheques, stock, production, sales, purchasing, HR and reporting.</p></div>
-      <div class="item"><b>Crystal Financial</b><p>Financial system with cost centers, cheque management and accounting reports.</p></div>
-    </div>
-  </section>
+      <div class="role">
+        <div class="role-head"><h3>Software Engineer → Senior Software Engineer</h3><span class="dates">Jun 2014 – Dec 2016</span></div>
+        <div class="org">Alawael <span>· Egypt</span></div>
+        <ul>
+          <li>Owned the full development lifecycle for internal business applications, from requirements analysis to deployment and post-release enhancement.</li>
+          <li>Translated business requirements into technical specifications and improved the performance of existing systems.</li>
+          <li>Built claims-documentation features and conducted structured QA prior to release.</li>
+        </ul>
+      </div>
 
-  <section>
-    <h2>Certifications &amp; Training</h2>
-    <div class="grid">
-      <div class="item"><b><a href="https://www.credly.com/badges/88701cb9-09e9-4edd-b6c7-2bd5911b2dc1/linked_in_profile">Software Architecture Fundamentals</a></b><small>O'Reilly · Aug 2026</small></div>
-      <div class="item"><b><a href="https://www.credly.com/badges/f01217db-c173-405f-a259-9adaa3d086f5/linked_in_profile">DDD Distilled</a></b><small>O'Reilly · Jul 2026</small></div>
-      <div class="item"><b><a href="https://www.coursera.org/account/accomplishments/specialization/6HKRZ6UQ62YF">Generative Adversarial Networks (GANs)</a></b><small>Coursera · Mar – Apr 2026</small></div>
-      <div class="item"><b><a href="https://www.coursera.org/account/accomplishments/specialization/ER7HG8QE7XP2">PyTorch for Deep Learning</a></b><small>Coursera · Jan – Feb 2026</small></div>
-      <div class="item"><b><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/8YNKQNCS49BB">Natural Language Processing</a></b><small>Coursera · Sep – Oct 2020</small></div>
-      <div class="item"><b><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/4TS8NYMXZ7C7">TensorFlow in Practice</a></b><small>Coursera · Jul – Aug 2020</small></div>
-      <div class="item"><b><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/H872Z6FSWEG6">Deep Learning Specialization</a></b><small>Coursera · Jun – Jul 2020</small></div>
-      <div class="item"><b>Become an AI and Machine Learning Specialist: Part I</b><small>LinkedIn Learning · Jun – Aug 2018</small></div>
-    </div>
-  </section>
+      <div class="role">
+        <div class="role-head"><h3>Software Engineer</h3><span class="dates">May 2012 – May 2014</span></div>
+        <div class="org">Overload <span>· Egypt</span></div>
+        <ul>
+          <li>Developed web-based commerce applications using Java, JSP, Servlets, SQL, HTML, and CSS.</li>
+          <li>Resolved production issues in .NET applications and led handover sessions on configuration, source code, and deployment.</li>
+        </ul>
+      </div>
+    </section>
 
-  <section>
-    <h2>Education &amp; Languages</h2>
-    <p style="margin:0 0 6px"><b>B.Sc. Mathematics and Computer Science</b>, Faculty of Science, Port Said University · 2008 – 2012</p>
-    <p style="margin:0;color:var(--muted)">Arabic (native) · English C1 (writing B2)</p>
-  </section>
+    <section>
+      <h2>Selected Projects</h2>
+      <div class="projects">
+        <div class="project"><b>Security Operations Platform</b> <small>· 2022 – Present</small></div>
+        <div class="project"><b>Fillflix</b> <small>· 2020 – 2022</small><p>B2B logistics platform for carriers: fleet, load, bid and driver management, subscriptions, navigation, and real-time tracking.</p></div>
+        <div class="project"><b><a href="https://play.google.com/store/apps/details?id=com.masarategy">Masarat GPS Tracking</a></b><p>Real-time tracking of all driver locations.</p></div>
+        <div class="project"><b>Jiibli Driver</b><p>Real-time GPS tracking used to assign drivers to deliveries.</p></div>
+        <div class="project"><b><a href="https://play.google.com/store/apps/details?id=com.itsmart.partyuser">Ratbli</a></b><p>E-commerce platform connecting clients and providers.</p></div>
+        <div class="project"><b><a href="https://play.google.com/store/apps/details?id=com.itsmart.partyvendor">Ratbli Provider</a></b><p>Real-time tracking of order requests and their status.</p></div>
+        <div class="project"><b>Gulf Recruiter</b><p>Recruitment platform matching employers with candidates by skills and experience.</p></div>
+        <div class="project"><b>Financial System</b><p>Integrated ERP: accounting, cost centers, cheques, inventory, production, sales, purchasing, HR.</p></div>
+        <div class="project"><b>Crystal Financial</b><p>Cost centers, cheque management, and accounting reports.</p></div>
+        <div class="project"><b>Also:</b><p><a href="https://play.google.com/store/apps/details?id=com.itsmart.jiiblinaql">Jiibli Naql</a> · Jiibli Market · AlGharafa Sporting Club</p></div>
+      </div>
+    </section>
 
-  <footer>Source on <a href="https://github.com/elshaborymohammed/resume">GitHub</a></footer>
-</main>
+    <section>
+      <h2>Certifications</h2>
+      <table>
+        <tr><td><a href="https://www.credly.com/badges/88701cb9-09e9-4edd-b6c7-2bd5911b2dc1/linked_in_profile">Software Architecture Fundamentals</a></td><td>O'Reilly</td><td>2026</td></tr>
+        <tr><td><a href="https://www.credly.com/badges/f01217db-c173-405f-a259-9adaa3d086f5/linked_in_profile">DDD Distilled</a></td><td>O'Reilly</td><td>2026</td></tr>
+        <tr><td><a href="https://www.coursera.org/account/accomplishments/specialization/6HKRZ6UQ62YF">Generative Adversarial Networks (GANs) Specialization</a></td><td>Coursera</td><td>2026</td></tr>
+        <tr><td><a href="https://www.coursera.org/account/accomplishments/specialization/ER7HG8QE7XP2">PyTorch for Deep Learning Specialization</a></td><td>Coursera</td><td>2026</td></tr>
+        <tr><td><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/8YNKQNCS49BB">Natural Language Processing Specialization</a></td><td>Coursera</td><td>2020</td></tr>
+        <tr><td><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/4TS8NYMXZ7C7">TensorFlow in Practice Specialization</a></td><td>Coursera</td><td>2020</td></tr>
+        <tr><td><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/H872Z6FSWEG6">Deep Learning Specialization</a></td><td>Coursera</td><td>2020</td></tr>
+        <tr><td>Become an AI and Machine Learning Specialist: Part I</td><td>LinkedIn Learning</td><td>2018</td></tr>
+      </table>
+    </section>
+  </main>
+</div>
+<div class="actions">
+  <a href="https://github.com/elshaborymohammed/resume">View on GitHub</a>
+  <button onclick="window.print()">Print / Save as PDF</button>
+</div>
 </body>
 </html>
