@@ -70,7 +70,7 @@ I specialize in **event-driven microservices architecture**, **cloud-native infr
 ### 🏢 Tech Lead Software Engineer · **Solutions by STC**
 📅 May 2022 – Dec 2025 · 📍 Cairo, Egypt
 
-- **Team Leadership:** Led a team of 5 engineers as Tech Lead, owning sprint planning, code reviews, and technical mentorship, while driving architectural direction across the microservices platform.
+- **Team Leadership:** As Tech Lead, owned sprint planning, code reviews, and technical mentorship, while driving architectural direction across the microservices platform.
 - **Architected a microservices ecosystem** using Spring Boot and Apache Kafka, replacing synchronous REST communication with event-driven data streaming to markedly improve system availability and enable near-real-time data flow across distributed nodes.
 - **Guided the migration to a fully containerized infrastructure** using Kubernetes and Docker, substantially improving resource allocation efficiency and system resilience under production load.
 - **Engineered a low-latency data access layer** by integrating Apache Ignite for in-memory computing alongside APISIX as the cloud-native API gateway, significantly reducing dependency on direct database calls for high-frequency reads.
