@@ -115,7 +115,7 @@ An end-to-end B2B freight logistics platform that digitizes day-to-day operation
 - **Load marketplace & bidding:** carriers discover loads, submit competitive bids, and manage the load lifecycle from award to delivery.
 - **Fleet & driver operations:** centralized management of vehicles and drivers, including assignment of drivers to loads.
 - **Real-time visibility:** live GPS tracking and integrated navigation give dispatchers and drivers a shared, up-to-date view of every shipment.
-- **Subscription model:** tiered access to platform services for businesses of different sizes.
+- **Subscription model:** platform services offered on a subscription basis.
 
 Under the hood, the platform runs on high-traffic Java microservices that use CQRS to separate read and write workloads, with Elasticsearch powering fast search and MySQL guaranteeing transactional consistency.
 
